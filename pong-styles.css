@@ -14,7 +14,8 @@ body {
   left: 0;
   position: absolute;
   background-image: url("pixelheart.gif");
-  background-size: 250px 250px;
+  background-size: contain;
+  background-repeat: no-repeat;
 
 #left-paddle {
   background-color: yellow;
