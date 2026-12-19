@@ -15,18 +15,18 @@ body {
   position: absolute;
   background-image: url("heartgif.gif");
   background-size: cover;
+}
 
 #left-paddle {
-  background-color: yellow;
+  background-color: red;
   left: 10px;
   height: 25px;
 }
 
 #right-paddle {
-  background-color: black;
+  background-color: red;
   right: 10px;
- 
-  
+  height: 25px;  
 }
 
 #instructions {
