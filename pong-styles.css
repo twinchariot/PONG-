@@ -99,6 +99,4 @@ body {
   right: 1%;
 }
 
-#backgroundcolor {
-  body style="background-color: red;"
-}
+body { background-color: red; }
