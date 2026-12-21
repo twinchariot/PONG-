@@ -98,3 +98,7 @@ body {
 #right-score {
   right: 1%;
 }
+
+#backgroundcolor {
+  body style="background-color: red;"
+}
