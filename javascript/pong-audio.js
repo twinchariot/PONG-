@@ -52,7 +52,7 @@ soundArray.push(paddleSound);
 export var scoreSound = new soundFile("silence.mp3");
 soundArray.push(scoreSound);
 
-export var ambientSound = new soundFile("ES_Ambience, Industrial, Distant Machine Hammer, Impacts, Metal Factory - Epidemic Sound.mp3");
+export var ambientSound = new soundFile("ES_Motors, Turbine, Design, Blade, Propeller, Big, Slow, Airy - Epidemic Sound.mp3");
 soundArray.push(ambientSound);
 ambientSound.player.loop = true; //turn on looping
 ambientSound.player.volume.value = -2; //turn down volume
