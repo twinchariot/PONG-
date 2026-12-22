@@ -34,7 +34,7 @@ body {
   bottom: 0;
   position: absolute;
   margin: 10px;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Monospace, Arial, Helvetica, sans-serif;
 }
 
 #errors-debug {
@@ -43,7 +43,7 @@ body {
   position: absolute;
   margin: 10px;
   padding-left: 400px;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Monospace, Arial, Helvetica, sans-serif;
 }
 
 #errors {
@@ -86,7 +86,7 @@ body {
 .score {
   display: block;
   position: absolute;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Monospace, Arial, Helvetica, sans-serif;
   color: red;
   top: 0;
 }
